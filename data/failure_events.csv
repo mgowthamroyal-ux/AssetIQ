@@ -1,0 +1,231 @@
+failure_id,asset_id,failure_date,failure_mode,root_cause,downtime_hours,cost
+F0000,A0399,2026-10-03,Electrical,Insulation breakdown,29.1,2864.0
+F0001,A0484,2026-08-28,Wear,Misalignment,14.9,5726.0
+F0002,A0226,2026-08-16,Overheat,Blocked cooling,22.2,6199.0
+F0003,A0316,2026-09-21,Electrical,Insulation breakdown,23.2,4254.0
+F0004,A0380,2026-10-07,Seal,Seal aging and pressure cycling,22.5,26029.0
+F0005,A0111,2026-11-18,Electrical,Insulation breakdown,27.7,4124.0
+F0006,A0432,2026-10-06,Overheat,Blocked cooling,10.9,10476.0
+F0007,A0130,2026-09-07,Seal,Seal aging and pressure cycling,20.6,5915.0
+F0008,A0374,2026-09-10,Overheat,Blocked cooling,21.5,9955.0
+F0009,A0058,2026-10-25,Electrical,Insulation breakdown,18.3,8014.0
+F0010,A0135,2026-10-02,Overheat,Blocked cooling,38.0,4735.0
+F0011,A0263,2026-12-02,Wear,Misalignment,18.5,11700.0
+F0012,A0258,2026-10-03,Wear,Misalignment,17.1,5608.0
+F0013,A0418,2026-10-19,Overheat,Blocked cooling,46.7,7151.0
+F0014,A0498,2026-08-15,Seal,Seal aging and pressure cycling,42.1,2954.0
+F0015,A0056,2026-09-01,Corrosion,Moisture ingress,31.7,24512.0
+F0016,A0126,2026-11-25,Bearing,Lubrication degradation,28.4,4156.0
+F0017,A0175,2026-09-20,Seal,Seal aging and pressure cycling,11.8,4546.0
+F0018,A0236,2026-09-30,Bearing,Lubrication degradation,54.1,34481.0
+F0019,A0247,2026-10-22,Wear,Misalignment,22.5,3738.0
+F0020,A0421,2026-08-14,Corrosion,Moisture ingress,28.0,11630.0
+F0021,A0374,2026-10-11,Wear,Misalignment,41.4,10630.0
+F0022,A0016,2026-09-21,Seal,Seal aging and pressure cycling,39.8,45835.0
+F0023,A0226,2026-08-26,Seal,Seal aging and pressure cycling,32.7,9008.0
+F0024,A0305,2026-09-30,Wear,Misalignment,26.5,21539.0
+F0025,A0226,2026-10-04,Wear,Misalignment,32.8,7822.0
+F0026,A0068,2026-08-31,Overheat,Blocked cooling,34.2,9435.0
+F0027,A0198,2026-10-16,Bearing,Lubrication degradation,16.5,7702.0
+F0028,A0207,2026-11-12,Electrical,Insulation breakdown,25.0,14981.0
+F0029,A0087,2026-09-10,Bearing,Lubrication degradation,41.1,15567.0
+F0030,A0364,2026-12-10,Wear,Misalignment,17.5,16087.0
+F0031,A0153,2026-10-25,Bearing,Lubrication degradation,35.7,24126.0
+F0032,A0283,2026-11-15,Wear,Misalignment,27.3,4632.0
+F0033,A0253,2026-08-16,Bearing,Lubrication degradation,26.3,2267.0
+F0034,A0439,2026-11-14,Bearing,Lubrication degradation,63.1,8203.0
+F0035,A0065,2026-09-19,Overheat,Blocked cooling,53.4,42356.0
+F0036,A0059,2026-11-07,Electrical,Insulation breakdown,14.1,10640.0
+F0037,A0144,2026-11-19,Electrical,Insulation breakdown,20.3,30122.0
+F0038,A0212,2026-09-08,Corrosion,Moisture ingress,30.0,11704.0
+F0039,A0143,2026-09-09,Seal,Seal aging and pressure cycling,55.1,26116.0
+F0040,A0371,2026-08-14,Wear,Misalignment,25.0,4280.0
+F0041,A0113,2026-10-24,Electrical,Insulation breakdown,32.4,28561.0
+F0042,A0047,2026-11-15,Seal,Seal aging and pressure cycling,34.2,3412.0
+F0043,A0208,2026-09-29,Electrical,Insulation breakdown,54.7,7842.0
+F0044,A0374,2026-08-27,Bearing,Lubrication degradation,18.9,4544.0
+F0045,A0418,2026-09-17,Seal,Seal aging and pressure cycling,29.9,8808.0
+F0046,A0358,2026-09-28,Corrosion,Moisture ingress,39.7,30319.0
+F0047,A0271,2026-12-04,Bearing,Lubrication degradation,17.6,5809.0
+F0048,A0352,2026-08-23,Bearing,Lubrication degradation,32.9,45950.0
+F0049,A0330,2026-09-20,Corrosion,Moisture ingress,30.6,12717.0
+F0050,A0106,2026-10-28,Electrical,Insulation breakdown,48.9,2335.0
+F0051,A0268,2026-09-06,Bearing,Lubrication degradation,45.9,9345.0
+F0052,A0374,2026-11-30,Wear,Misalignment,52.1,5939.0
+F0053,A0153,2026-12-03,Wear,Misalignment,36.6,19906.0
+F0054,A0322,2026-09-25,Bearing,Lubrication degradation,50.7,3856.0
+F0055,A0239,2026-11-11,Seal,Seal aging and pressure cycling,19.5,5330.0
+F0056,A0250,2026-11-13,Electrical,Insulation breakdown,40.3,7945.0
+F0057,A0048,2026-11-03,Wear,Misalignment,22.2,15074.0
+F0058,A0328,2026-08-31,Bearing,Lubrication degradation,12.5,7371.0
+F0059,A0434,2026-08-13,Wear,Misalignment,19.0,10573.0
+F0060,A0070,2026-09-21,Seal,Seal aging and pressure cycling,24.0,4188.0
+F0061,A0183,2026-08-24,Bearing,Lubrication degradation,21.2,2224.0
+F0062,A0030,2026-09-14,Overheat,Blocked cooling,70.8,12582.0
+F0063,A0026,2026-10-28,Bearing,Lubrication degradation,37.1,15674.0
+F0064,A0493,2026-10-22,Bearing,Lubrication degradation,46.3,3698.0
+F0065,A0247,2026-09-03,Overheat,Blocked cooling,20.4,1989.0
+F0066,A0175,2026-08-09,Corrosion,Moisture ingress,11.3,11584.0
+F0067,A0128,2026-09-05,Electrical,Insulation breakdown,75.7,6058.0
+F0068,A0488,2026-10-05,Wear,Misalignment,9.3,38487.0
+F0069,A0118,2026-11-16,Corrosion,Moisture ingress,19.5,2185.0
+F0070,A0352,2026-09-23,Corrosion,Moisture ingress,42.0,24288.0
+F0071,A0133,2026-09-13,Bearing,Lubrication degradation,24.5,3153.0
+F0072,A0035,2026-10-17,Corrosion,Moisture ingress,33.3,8798.0
+F0073,A0331,2026-08-16,Seal,Seal aging and pressure cycling,17.4,4797.0
+F0074,A0001,2026-09-05,Wear,Misalignment,36.8,1878.0
+F0075,A0329,2026-08-11,Corrosion,Moisture ingress,14.6,1801.0
+F0076,A0117,2026-10-14,Bearing,Lubrication degradation,6.2,10692.0
+F0077,A0363,2026-10-03,Overheat,Blocked cooling,22.8,7246.0
+F0078,A0374,2026-10-21,Seal,Seal aging and pressure cycling,40.8,11129.0
+F0079,A0352,2026-10-26,Seal,Seal aging and pressure cycling,21.7,45377.0
+F0080,A0021,2026-09-27,Overheat,Blocked cooling,34.4,4442.0
+F0081,A0343,2026-11-27,Wear,Misalignment,71.1,22295.0
+F0082,A0493,2026-12-04,Overheat,Blocked cooling,38.2,3036.0
+F0083,A0111,2026-08-21,Corrosion,Moisture ingress,35.8,4038.0
+F0084,A0128,2026-12-04,Overheat,Blocked cooling,45.9,6845.0
+F0085,A0390,2026-09-01,Bearing,Lubrication degradation,30.3,14211.0
+F0086,A0083,2026-09-08,Corrosion,Moisture ingress,22.1,6279.0
+F0087,A0325,2026-10-14,Seal,Seal aging and pressure cycling,51.1,10388.0
+F0088,A0364,2026-08-10,Electrical,Insulation breakdown,45.0,16430.0
+F0089,A0029,2026-09-23,Seal,Seal aging and pressure cycling,19.7,9568.0
+F0090,A0269,2026-09-01,Seal,Seal aging and pressure cycling,27.0,11732.0
+F0091,A0274,2026-10-08,Electrical,Insulation breakdown,38.4,10195.0
+F0092,A0146,2026-11-20,Overheat,Blocked cooling,13.1,1871.0
+F0093,A0438,2026-12-05,Corrosion,Moisture ingress,38.3,9618.0
+F0094,A0084,2026-09-03,Electrical,Insulation breakdown,36.2,5784.0
+F0095,A0182,2026-10-16,Electrical,Insulation breakdown,15.9,24904.0
+F0096,A0416,2026-10-07,Corrosion,Moisture ingress,65.2,5345.0
+F0097,A0087,2026-09-29,Seal,Seal aging and pressure cycling,25.4,27586.0
+F0098,A0394,2026-10-28,Corrosion,Moisture ingress,24.2,11062.0
+F0099,A0042,2026-12-13,Wear,Misalignment,47.1,10828.0
+F0100,A0244,2026-09-28,Seal,Seal aging and pressure cycling,51.5,23055.0
+F0101,A0039,2026-08-15,Corrosion,Moisture ingress,18.1,11250.0
+F0102,A0329,2026-12-04,Wear,Misalignment,28.8,4158.0
+F0103,A0380,2026-12-06,Corrosion,Moisture ingress,10.9,35745.0
+F0104,A0416,2026-09-17,Seal,Seal aging and pressure cycling,45.8,5259.0
+F0105,A0489,2026-10-11,Corrosion,Moisture ingress,30.5,34116.0
+F0106,A0329,2026-11-27,Wear,Misalignment,14.1,3204.0
+F0107,A0374,2026-10-11,Seal,Seal aging and pressure cycling,21.0,6953.0
+F0108,A0250,2026-10-08,Corrosion,Moisture ingress,17.3,7989.0
+F0109,A0463,2026-12-04,Wear,Misalignment,20.4,4743.0
+F0110,A0321,2026-11-22,Seal,Seal aging and pressure cycling,11.4,17461.0
+F0111,A0445,2026-10-11,Electrical,Insulation breakdown,57.8,8918.0
+F0112,A0106,2026-08-27,Overheat,Blocked cooling,18.4,2237.0
+F0113,A0249,2026-10-02,Electrical,Insulation breakdown,31.3,3511.0
+F0114,A0354,2026-11-02,Corrosion,Moisture ingress,38.2,23483.0
+F0115,A0092,2026-09-11,Bearing,Lubrication degradation,51.5,2549.0
+F0116,A0093,2026-10-15,Overheat,Blocked cooling,31.8,3088.0
+F0117,A0488,2026-10-31,Corrosion,Moisture ingress,27.4,38206.0
+F0118,A0212,2026-08-18,Wear,Misalignment,32.5,6613.0
+F0119,A0087,2026-10-20,Corrosion,Moisture ingress,18.0,34093.0
+F0120,A0157,2026-11-10,Electrical,Insulation breakdown,18.8,10196.0
+F0121,A0198,2026-09-03,Electrical,Insulation breakdown,27.0,5986.0
+F0122,A0310,2026-10-17,Wear,Misalignment,9.4,34978.0
+F0123,A0465,2026-11-07,Overheat,Blocked cooling,22.1,15869.0
+F0124,A0491,2026-08-12,Bearing,Lubrication degradation,24.6,10610.0
+F0125,A0322,2026-10-29,Overheat,Blocked cooling,71.5,4324.0
+F0126,A0343,2026-09-09,Wear,Misalignment,54.7,33564.0
+F0127,A0153,2026-09-27,Bearing,Lubrication degradation,38.2,28403.0
+F0128,A0422,2026-10-30,Bearing,Lubrication degradation,46.3,10797.0
+F0129,A0094,2026-08-07,Wear,Misalignment,18.7,4056.0
+F0130,A0056,2026-08-09,Overheat,Blocked cooling,32.9,20202.0
+F0131,A0485,2026-10-04,Electrical,Insulation breakdown,43.6,3620.0
+F0132,A0432,2026-12-08,Corrosion,Moisture ingress,18.8,10906.0
+F0133,A0146,2026-08-07,Overheat,Blocked cooling,14.4,1803.0
+F0134,A0329,2026-11-17,Seal,Seal aging and pressure cycling,36.3,4685.0
+F0135,A0227,2026-08-16,Seal,Seal aging and pressure cycling,15.2,34489.0
+F0136,A0153,2026-10-09,Overheat,Blocked cooling,39.8,35953.0
+F0137,A0134,2026-10-01,Seal,Seal aging and pressure cycling,51.1,35997.0
+F0138,A0068,2026-10-06,Electrical,Insulation breakdown,19.1,8630.0
+F0139,A0267,2026-08-17,Electrical,Insulation breakdown,19.8,6675.0
+F0140,A0220,2026-11-12,Corrosion,Moisture ingress,50.4,4715.0
+F0141,A0252,2026-09-11,Seal,Seal aging and pressure cycling,31.9,27488.0
+F0142,A0093,2026-11-15,Wear,Misalignment,47.2,3813.0
+F0143,A0474,2026-10-31,Wear,Misalignment,27.5,3164.0
+F0144,A0317,2026-10-17,Seal,Seal aging and pressure cycling,28.5,9988.0
+F0145,A0454,2026-09-16,Electrical,Insulation breakdown,31.5,4983.0
+F0146,A0057,2026-10-30,Bearing,Lubrication degradation,64.5,28507.0
+F0147,A0310,2026-12-14,Seal,Seal aging and pressure cycling,45.4,17462.0
+F0148,A0416,2026-12-05,Overheat,Blocked cooling,21.8,9466.0
+F0149,A0156,2026-12-04,Corrosion,Moisture ingress,34.0,4437.0
+F0150,A0089,2026-09-04,Corrosion,Moisture ingress,26.6,20312.0
+F0151,A0124,2026-10-22,Overheat,Blocked cooling,24.2,6997.0
+F0152,A0127,2026-09-27,Wear,Misalignment,39.3,9528.0
+F0153,A0220,2026-12-10,Wear,Misalignment,35.6,2248.0
+F0154,A0154,2026-12-08,Wear,Misalignment,19.2,11471.0
+F0155,A0126,2026-11-27,Electrical,Insulation breakdown,31.5,2892.0
+F0156,A0322,2026-08-28,Corrosion,Moisture ingress,23.8,2104.0
+F0157,A0033,2026-09-17,Seal,Seal aging and pressure cycling,38.1,2324.0
+F0158,A0164,2026-11-07,Overheat,Blocked cooling,23.3,45982.0
+F0159,A0335,2026-11-12,Seal,Seal aging and pressure cycling,28.6,25414.0
+F0160,A0086,2026-09-21,Overheat,Blocked cooling,24.5,14201.0
+F0161,A0096,2026-08-24,Overheat,Blocked cooling,12.4,2268.0
+F0162,A0091,2026-08-24,Bearing,Lubrication degradation,62.9,8934.0
+F0163,A0001,2026-11-03,Wear,Misalignment,31.4,4438.0
+F0164,A0231,2026-10-05,Overheat,Blocked cooling,64.0,2244.0
+F0165,A0030,2026-10-09,Corrosion,Moisture ingress,32.1,6961.0
+F0166,A0127,2026-11-20,Electrical,Insulation breakdown,42.7,8259.0
+F0167,A0497,2026-08-09,Overheat,Blocked cooling,22.5,43882.0
+F0168,A0463,2026-11-13,Corrosion,Moisture ingress,22.8,2778.0
+F0169,A0093,2026-09-11,Bearing,Lubrication degradation,30.5,2184.0
+F0170,A0152,2026-12-06,Seal,Seal aging and pressure cycling,63.7,11867.0
+F0171,A0226,2026-12-09,Wear,Misalignment,19.5,9576.0
+F0172,A0414,2026-10-11,Electrical,Insulation breakdown,10.9,10880.0
+F0173,A0384,2026-09-17,Seal,Seal aging and pressure cycling,49.8,4056.0
+F0174,A0068,2026-09-06,Wear,Misalignment,43.9,9737.0
+F0175,A0067,2026-08-30,Bearing,Lubrication degradation,25.2,2954.0
+F0176,A0209,2026-12-14,Seal,Seal aging and pressure cycling,75.6,20798.0
+F0177,A0436,2026-08-31,Electrical,Insulation breakdown,77.1,9877.0
+F0178,A0444,2026-10-04,Bearing,Lubrication degradation,11.9,3950.0
+F0179,A0056,2026-10-08,Electrical,Insulation breakdown,22.2,34888.0
+F0180,A0274,2026-11-03,Overheat,Blocked cooling,30.4,13147.0
+F0181,A0078,2026-11-24,Overheat,Blocked cooling,37.6,26839.0
+F0182,A0332,2026-10-18,Overheat,Blocked cooling,35.0,12257.0
+F0183,A0463,2026-11-13,Seal,Seal aging and pressure cycling,31.3,3641.0
+F0184,A0226,2026-10-19,Bearing,Lubrication degradation,18.1,7700.0
+F0185,A0046,2026-10-02,Wear,Misalignment,39.9,4173.0
+F0186,A0277,2026-08-27,Electrical,Insulation breakdown,41.0,26654.0
+F0187,A0206,2026-09-03,Wear,Misalignment,48.2,4571.0
+F0188,A0388,2026-10-02,Bearing,Lubrication degradation,16.8,8774.0
+F0189,A0164,2026-08-12,Wear,Misalignment,28.1,37008.0
+F0190,A0438,2026-09-17,Corrosion,Moisture ingress,24.6,17047.0
+F0191,A0127,2026-10-06,Overheat,Blocked cooling,16.6,7603.0
+F0192,A0081,2026-10-07,Bearing,Lubrication degradation,27.9,3523.0
+F0193,A0147,2026-11-20,Electrical,Insulation breakdown,18.5,24187.0
+F0194,A0028,2026-12-10,Overheat,Blocked cooling,15.3,8487.0
+F0195,A0132,2026-11-09,Electrical,Insulation breakdown,44.2,20019.0
+F0196,A0325,2026-08-17,Corrosion,Moisture ingress,25.1,16844.0
+F0197,A0070,2026-09-29,Bearing,Lubrication degradation,21.7,4531.0
+F0198,A0058,2026-11-09,Wear,Misalignment,53.7,8610.0
+F0199,A0068,2026-10-23,Seal,Seal aging and pressure cycling,41.5,8674.0
+F0200,A0042,2026-10-05,Corrosion,Moisture ingress,10.3,7398.0
+F0201,A0438,2026-10-02,Overheat,Blocked cooling,37.8,13477.0
+F0202,A0476,2026-09-28,Corrosion,Moisture ingress,37.7,3087.0
+F0203,A0030,2026-10-21,Electrical,Insulation breakdown,27.3,14727.0
+F0204,A0368,2026-08-30,Seal,Seal aging and pressure cycling,26.8,1941.0
+F0205,A0359,2026-10-13,Electrical,Insulation breakdown,13.1,39327.0
+F0206,A0498,2026-09-02,Overheat,Blocked cooling,75.1,2661.0
+F0207,A0170,2026-11-03,Seal,Seal aging and pressure cycling,27.8,3755.0
+F0208,A0134,2026-11-27,Corrosion,Moisture ingress,36.8,36814.0
+F0209,A0226,2026-10-12,Electrical,Insulation breakdown,28.6,6201.0
+F0210,A0422,2026-09-26,Seal,Seal aging and pressure cycling,21.9,7803.0
+F0211,A0354,2026-12-07,Wear,Misalignment,45.8,32302.0
+F0212,A0229,2026-10-31,Electrical,Insulation breakdown,33.5,9042.0
+F0213,A0112,2026-10-01,Seal,Seal aging and pressure cycling,27.9,2006.0
+F0214,A0353,2026-08-10,Corrosion,Moisture ingress,36.6,31287.0
+F0215,A0421,2026-08-09,Wear,Misalignment,29.9,6838.0
+F0216,A0199,2026-09-04,Overheat,Blocked cooling,66.1,3725.0
+F0217,A0329,2026-09-06,Corrosion,Moisture ingress,45.1,3644.0
+F0218,A0199,2026-11-08,Corrosion,Moisture ingress,39.4,1831.0
+F0219,A0236,2026-10-11,Wear,Misalignment,13.9,27173.0
+F0220,A0258,2026-12-14,Seal,Seal aging and pressure cycling,40.1,10011.0
+F0221,A0374,2026-10-16,Seal,Seal aging and pressure cycling,39.6,10265.0
+F0222,A0487,2026-12-02,Electrical,Insulation breakdown,18.7,1977.0
+F0223,A0219,2026-10-17,Corrosion,Moisture ingress,13.8,2711.0
+F0224,A0165,2026-09-22,Corrosion,Moisture ingress,44.2,3064.0
+F0225,A0189,2026-11-07,Bearing,Lubrication degradation,46.8,2339.0
+F0226,A0068,2026-10-04,Wear,Misalignment,22.8,7656.0
+F0227,A0141,2026-09-11,Electrical,Insulation breakdown,22.3,15100.0
+F0228,A0048,2026-10-07,Overheat,Blocked cooling,33.3,8024.0
+F0229,A0212,2026-11-01,Wear,Misalignment,25.1,9515.0

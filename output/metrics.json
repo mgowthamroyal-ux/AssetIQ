@@ -1,0 +1,26 @@
+{
+ "roc_auc": 0.8786310299869622,
+ "pr_auc": 0.7053272320713395,
+ "recall_at_0_5": 0.66,
+ "rul_mae_days": 9.686674065589905,
+ "rul_mae_pct": 164.73935485697118,
+ "est_downtime_reduction_pct": 49.5,
+ "est_asset_life_extension_pct": 19.8,
+ "est_maint_cost_reduction_pct": 16.5,
+ "best_params": {
+  "n_estimators": 376,
+  "max_depth": 6,
+  "learning_rate": 0.03313645944323642,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8
+ },
+ "n_train": 12348,
+ "n_test": 2401,
+ "anomaly_precision": 0.8652631578947368,
+ "failures_with_3to7d_anomaly_lead_pct": 53.91304347826087,
+ "top20pct_criticality_downtime_share": 92.60608612660309,
+ "work_order_rubric": 5.0,
+ "root_cause_rubric": 5.0,
+ "capital_rubric": 5.0,
+ "replace_candidates": 62
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AssetIQ - AI Asset Management</title>
+<meta name="claude:search" content="Dark landing page for AssetIQ, an AI enterprise asset management system, with glossy 3D neon bubbles that follow the cursor and glassmorphism cards showing predictive maintenance metrics. Looks like an abstract-background SaaS landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--t:#fff;--m:#b9bdd6;--cy:#00c8ff;--pu:#b24bff;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.2);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000}}
+:root[data-theme="dark"]{--bg:#000}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--t);font-family:"Josefin Sans",system-ui,sans-serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.dots{position:absolute;width:120px;height:170px;background:radial-gradient(circle,#fff 1.6px,transparent 2px) 0 0/20px 20px;opacity:.9;pointer-events:none}
+.lines{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.8}
+main,header,footer{position:relative;z-index:2}
+.glass{background:var(--g);border:1px solid var(--gb);border-radius:22px;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:0 10px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.25)}
+header{display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:14px auto 0;padding:12px 18px}
+.logo{font-size:30px;font-weight:600;background:linear-gradient(90deg,var(--pu),#e070ff);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.5px}
+nav{display:flex;gap:26px;align-items:center;font-size:14px}nav a{color:#fff;text-decoration:none;opacity:.9}nav a:hover{color:var(--cy)}
+.btn{display:inline-block;background:var(--cy);color:#001018;border-radius:999px;padding:9px 20px;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 0 22px rgba(0,200,255,.55)}
+.btn.gl{background:var(--g);color:#fff;border:1px solid var(--gb);box-shadow:none;backdrop-filter:blur(12px)}
+.hero{max-width:1200px;margin:0 auto;padding:70px 20px 90px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:82vh;position:relative}
+.hero .dots{left:-10px;top:30px}
+h1{font-size:clamp(38px,6vw,64px);font-weight:600;margin:0;line-height:1.05}h1 span{display:block;font-weight:300}
+.lead{color:var(--m);max-width:520px;line-height:1.6;font-size:16px;margin:18px 0 26px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.card{padding:18px}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kpi{padding:12px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.kpi small{display:block;color:var(--m);font-size:12px}.kpi b{font-size:24px}
+.bars{display:flex;align-items:flex-end;gap:7px;height:90px;margin:16px 0 6px}.bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--cy),var(--pu))}
+.row{display:flex;justify-content:space-between;font-size:14px;padding:8px 0;border-top:1px solid rgba(255,255,255,.12)}.row b{color:#ff7ab6}
+section{max-width:1200px;margin:0 auto;padding:40px 20px}h2{font-size:clamp(26px,4vw,38px);font-weight:600;margin:0 0 6px}.sub{color:var(--m);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.grid .glass{padding:22px}.grid h3{margin:0 0 8px;font-size:20px}.grid p{margin:0;color:var(--m);line-height:1.55}
+.ic{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px;background:linear-gradient(135deg,var(--cy),var(--pu));font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.stats .glass{padding:18px;text-align:center}.stats b{font-size:34px;display:block;background:linear-gradient(90deg,var(--cy),var(--pu));-webkit-background-clip:text;background-clip:text;color:transparent}.stats span{color:var(--m);font-size:13px}
+footer{text-align:center;color:var(--m);padding:40px 20px 50px;font-size:13px}
+@media(max-width:860px){nav a:not(.btn){display:none}.hero{grid-template-columns:1fr;padding-top:40px;min-height:auto}.logo{font-size:26px}.hero .dots{width:80px;height:110px;opacity:.6}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<svg class="lines" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q300 20 520 -10" stroke="#fff" fill="none" stroke-width="1.2"/><path d="M0 100 Q200 70 330 40" stroke="#fff" fill="none" stroke-dasharray="3 5"/><path d="M880 -10 Q1000 90 1200 90" stroke="#fff" fill="none" stroke-width="1.2"/></svg>
+<header class="glass"><div class="logo">AssetIQ</div>
+<nav><a href="#about">About</a><a href="#solution">Solution</a><a href="#team">Metrics</a><a href="#portfolio">Roles</a><a href="#faq">FAQ</a><a class="btn" href="#solution">Get Started</a></nav></header>
+<main>
+<div class="hero" id="about"><div class="dots"></div>
+<div><h1>Asset Management<span>Predict. Prevent. Prioritize.</span></h1>
+<p class="lead">An AI-powered enterprise asset management system that predicts failures before they happen, forecasts remaining useful life, and turns sensor data into prioritized maintenance actions.</p>
+<div class="cta"><a class="btn" href="#solution">Explore the system</a><a class="btn gl" href="#team">View metrics</a></div></div>
+<div class="glass card"><div class="kpis"><div class="kpi"><small>Assets</small><b>500</b></div><div class="kpi"><small>Sensors</small><b>343</b></div><div class="kpi"><small>Failures</small><b>230</b></div></div>
+<div class="bars" aria-label="Weekly downtime"><i style="height:35%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:80%"></i><i style="height:55%"></i><i style="height:95%"></i><i style="height:50%"></i><i style="height:70%"></i></div>
+<div class="row"><span>Top risk asset</span><b>High</b></div><div class="row"><span>Next failure window</span><b>30 days</b></div></div></div>
+<section id="solution"><h2>One platform, full asset lifecycle</h2><p class="sub">From procurement to retirement, everything in a single multi-tab console.</p>
+<div class="grid"><div class="glass"><div class="ic">&#9881;</div><h3>Failure Prediction</h3><p>XGBoost classifier with SHAP drivers shows why each asset is at risk in the next 30 days.</p></div>
+<div class="glass"><div class="ic">&#9202;</div><h3>Remaining Useful Life</h3><p>Degradation curves and predicted failure dates for every sensor-equipped asset.</p></div>
+<div class="glass"><div class="ic">&#9888;</div><h3>Anomaly Detection</h3><p>IsolationForest plus z-score alerts catch sensor drift before breakdowns.</p></div>
+<div class="glass"><div class="ic">&#9998;</div><h3>GenAI Work Orders</h3><p>Auto-drafted work orders, 5-Why root causes and capital replacement cases.</p></div></div></section>
+<section id="team"><h2>Model performance</h2><p class="sub">Measured on a chronological hold-out set.</p>
+<div class="stats"><div class="glass"><b>0.88</b><span>ROC-AUC</span></div><div class="glass"><b>0.71</b><span>PR-AUC</span></div><div class="glass"><b>0.87</b><span>Anomaly precision</span></div><div class="glass"><b>93%</b><span>Downtime in top-20% risk</span></div></div></section>
+<section id="portfolio"><h2>Built for every role</h2><p class="sub">Role-based views keep each team focused.</p>
+<div class="grid"><div class="glass"><h3>Operator</h3><p>Own assets, live sensors, work orders.</p></div><div class="glass"><h3>Maintenance Engineer</h3><p>Assigned assets, schedules, spare parts.</p></div><div class="glass"><h3>Plant Manager</h3><p>Fleet analytics, risk and reliability.</p></div><div class="glass"><h3>CFO</h3><p>TCO, depreciation and replace-vs-repair.</p></div></div></section>
+<section id="faq"><div class="glass card" style="padding:26px"><h2>Ready to see it run?</h2><p class="sub" style="margin-bottom:16px">Launch the Streamlit console locally with <b>streamlit run app.py</b>.</p><a class="btn" href="#about">Back to top</a></div></section>
+</main><footer>AssetIQ &middot; AI-powered Enterprise Asset Management &middot; Move your cursor over the background</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var cv=document.getElementById('gl'),R;
+try{R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){return}
+R.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);C.position.z=12;
+var VS='uniform float t,amp,seed;varying vec3 n;varying vec3 v;void main(){vec3 q=position;float d=sin(q.x*1.7+t+seed)*sin(q.y*1.9+t*.8)*sin(q.z*1.5+t*.6+seed)*amp;q+=normal*d;vec4 mv=modelViewMatrix*vec4(q,1.);n=normalize(normalMatrix*normal);v=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}';
+var FS='uniform vec3 c1,c2;varying vec3 n;varying vec3 v;void main(){float f=pow(1.-max(dot(n,v),0.),2.2);vec3 rim=mix(c1,c2,smoothstep(-1.,1.,n.y+n.x*.6));vec3 l=normalize(vec3(-.5,.8,.6));float s=pow(max(dot(reflect(-l,n),v),0.),70.);float h=smoothstep(.97,1.,dot(n,normalize(vec3(-.45,.6,.65))));vec3 col=rim*f*1.7+vec3(1.)*(s*.9+h);gl_FragColor=vec4(col,clamp(.1+f*.95+s+h,0.,1.));}';
+function mat(a,b,seed,amp){return new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{t:{value:0},amp:{value:amp},seed:{value:seed},c1:{value:new THREE.Color(a)},c2:{value:new THREE.Color(b)}},vertexShader:VS,fragmentShader:FS})}
+var G=new THREE.IcosahedronGeometry(1,5);
+var defs=[
+{fx:-.02,fy:-.38,s:[.9,.9,.9],a:0,c:['#00c8ff','#00c8ff'],d:1.2,sd:1},
+{fx:.17,fy:-.34,s:[1.5,1,1],a:.12,c:['#ff3ec9','#00c8ff'],d:1.8,sd:2},
+{fx:-.47,fy:-.4,s:[2.6,1.7,1.5],a:.22,c:['#b24bff','#3a6bff'],d:.8,sd:3},
+{fx:.42,fy:-.33,s:[3.2,1.7,1.5],a:.25,c:['#00c8ff','#b24bff'],d:1,sd:4},
+{fx:.1,fy:-.55,s:[1.6,1,1],a:.2,c:['#b24bff','#ff3ec9'],d:1.4,sd:5},
+{fx:.48,fy:.05,s:[.35,.35,.35],a:0,c:['#00c8ff','#b24bff'],d:2.2,sd:6}];
+var O=defs.map(function(d){var m=new THREE.Mesh(G,mat(d.c[0],d.c[1],d.sd*3.1,d.a));S.add(m);return{m:m,d:d,p:new THREE.Vector3()}});
+var W=1,H=1,aw=1,ah=1,mx=0,my=0,sx=0,sy=0;
+function size(){W=innerWidth;H=innerHeight;R.setSize(W,H,false);C.aspect=W/H;C.updateProjectionMatrix();ah=2*Math.tan(22.5*Math.PI/180)*12;aw=ah*C.aspect}
+size();addEventListener('resize',size);
+function mv(x,y){mx=x/W*2-1;my=-(y/H*2-1)}
+addEventListener('pointermove',function(e){mv(e.clientX,e.clientY)});
+addEventListener('touchmove',function(e){var t=e.touches[0];mv(t.clientX,t.clientY)},{passive:true});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,T=0;
+function loop(){
+ requestAnimationFrame(loop);T+=rm?.002:.012;sx+=(mx-sx)*.06;sy+=(my-sy)*.06;
+ var k=Math.min(1,C.aspect*1.15),cx=sx*aw/2,cy=sy*ah/2;
+ O.forEach(function(o){var d=o.d,bx=d.fx*aw,by=(d.fy+(C.aspect<1?.0:0))*ah;
+  var tx=bx+sx*d.d*.9,ty=by+sy*d.d*.6,dx=tx-cx,dy=ty-cy,dist=Math.hypot(dx,dy),r=2.6*k+1;
+  if(dist<r&&dist>.001){var f=(r-dist)/r*1.4;tx+=dx/dist*f;ty+=dy/dist*f}
+  o.p.x+=(tx-o.p.x)*.07;o.p.y+=(ty-o.p.y)*.07;o.m.position.set(o.p.x,o.p.y,-d.d);
+  o.m.scale.set(d.s[0]*k,d.s[1]*k,d.s[2]*k);o.m.rotation.y=T*.5*d.d+sx*.8;o.m.rotation.x=sy*.5+T*.2;o.m.material.uniforms.t.value=T});
+ R.render(S,C)}
+loop();
+})();
+</script>
+</body></html>
