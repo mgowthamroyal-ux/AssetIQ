@@ -415,8 +415,9 @@ with st.sidebar:
     with st.expander('Change Password',icon=':material/lock_reset:',expanded=st.session_state.get('_cp_expand',False)):
         _cp_flash=st.session_state.pop('aiq_cp_flash',None)
         if _cp_flash:
-            (_cl,_cm)=_cp_flash
-            st.success(_cm) if _cl=='success' else st.error(_cm)
+            _cl,_cm=_cp_flash
+            if _cl=='success': st.success(str(_cm))
+            else: st.error(str(_cm))
         _busy_cp=st.session_state.get('_busy_cp',False)
         with st.form('aiq_chg_pwd_form',clear_on_submit=False):
             _cur=st.text_input('Current password',type='password',key='cp_cur',disabled=_busy_cp)
@@ -603,7 +604,9 @@ if 'Work Orders' in T:
                     st.session_state['_busy_nwo']=False
             st.rerun()
         _nwo_f=st.session_state.pop('aiq_nwo_flash',None)
-        if _nwo_f: st.success(_nwo_f[1]) if _nwo_f[0]=='success' else st.error(_nwo_f[1])
+        if _nwo_f:
+            if _nwo_f[0]=='success': st.success(str(_nwo_f[1]))
+            else: st.error(str(_nwo_f[1]))
         a=st.selectbox('GenAI draft for',sc.sort_values('failure_prob',ascending=False).asset_id,key='wog')
         _busy_wog=st.session_state.get('_busy_wog',False)
         st.button('Draft with GenAI',key='btn_wog',disabled=_busy_wog,on_click=_queue,args=('_busy_wog',))
@@ -682,7 +685,9 @@ if 'Admin' in T and _auth_role=='Admin':
                     st.session_state['_busy_crit']=False
             st.rerun()
         _cf=st.session_state.pop('aiq_crit_flash',None)
-        if _cf: st.success(_cf[1]) if _cf[0]=='success' else st.error(_cf[1])
+        if _cf:
+            if _cf[0]=='success': st.success(str(_cf[1]))
+            else: st.error(str(_cf[1]))
         st.subheader('RBAC'); st.dataframe(pd.DataFrame({r:[t in v for t in ALL] for r,v in ROLES.items()},index=ALL))
         _busy_train=st.session_state.get('_busy_train',False)
         st.button('Retrain all models (~1 min)',key='btn_retrain',disabled=_busy_train,on_click=_queue,args=('_busy_train',))
@@ -697,7 +702,9 @@ if 'Admin' in T and _auth_role=='Admin':
                     st.session_state['_busy_train']=False
             st.rerun()
         _tf=st.session_state.pop('aiq_train_flash',None)
-        if _tf: st.success(_tf[1]) if _tf[0]=='success' else st.error(_tf[1])
+        if _tf:
+            if _tf[0]=='success': st.success(str(_tf[1]))
+            else: st.error(str(_tf[1]))
         st.subheader('What-If simulator'); c=st.columns(3); mf=c[0].slider('Maintenance frequency x',.5,2.,1.,.1); fr=c[1].slider('Failure rate change %',-50,50,0); cc=c[2].slider('Maintenance cost change %',-30,50,0)
         n=len(Mx); fl=len(fail); mttr=fail.downtime_hours.mean(); nf=fl*(1+fr/100)/(mf**.5); dh=nf*mttr; base_dt=fl*mttr; lossr=Mx.criticality.map(P.LOSS).mean(); mc_=mh.cost.sum()/3
         newc=mc_*mf*(1+cc/100); up0=1-base_dt/(n*4320); up1=1-dh/(n*4320); k=st.columns(3); k[0].metric('Uptime',f'{up1:.3%}',f'{(up1-up0)*100:+.3f} pts'); k[1].metric('Downtime (h/180d)',f'{dh:.0f}',f'{dh-base_dt:+.0f}'); k[2].metric('Annual TCO impact ($)',f'{(newc-mc_)+(dh-base_dt)*2*lossr:+,.0f}')
